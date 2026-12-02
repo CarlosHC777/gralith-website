@@ -15,9 +15,9 @@ export const automationFeatures = [
   },
   {
     icon: GitBranch,
-    title: "Flujos automatizados",
+    title: "Automatización gradual",
     description:
-      "Acciones, alertas e integraciones que ejecutan tareas repetitivas en segundo plano.",
+      "Identificamos oportunidades de automatización e integración durante el diagnóstico y evaluamos su viabilidad en fases posteriores.",
   },
   {
     icon: MonitorCheck,
@@ -40,12 +40,12 @@ export const automationProcessSteps = [
   ],
   [
     "3",
-    "Automatización inicial",
-    "Construimos una primera versión funcional enfocada en reducir fricción manual.",
+    "Primera fase propuesta",
+    "Definimos qué se puede abordar primero, según el alcance y las capacidades disponibles.",
   ],
   [
     "4",
-    "Seguimiento y ajuste",
-    "Ajustamos con base en uso real, responsables y métricas concretas.",
+    "Seguimiento previsto",
+    "Acordamos cómo evaluar resultados si se aprueba la implementación.",
   ],
 ];

@@ -24,8 +24,8 @@ const automationInputs = [
 ];
 
 const automationOutputs = [
-  { label: "Tareas", icon: ListChecks },
-  { label: "Reportes", icon: MonitorCheck },
+  { label: "Etapas", icon: ListChecks },
+  { label: "Información", icon: MonitorCheck },
   { label: "Responsables", icon: ShieldCheck },
   { label: "Seguimiento", icon: GitBranch },
 ];
@@ -60,7 +60,7 @@ function AutomationSystemVisual() {
             </p>
             <p className="mt-2 text-2xl font-semibold">Gralith</p>
             <p className="mx-auto mt-2 max-w-44 text-sm leading-6 opacity-85">
-              Convierte entradas dispersas en flujos medibles.
+              Un flujo por definir a partir del diagnóstico.
             </p>
           </div>
         </SectionReveal>
@@ -78,8 +78,12 @@ function AutomationSystemVisual() {
         </StaggerContainer>
       </div>
 
+      <p className="mt-4 text-xs leading-5 text-[var(--gralith-dark-text-secondary)]">
+        Esquema conceptual: no representa integraciones ni automatizaciones disponibles.
+      </p>
+
       <div className="mt-4 grid gap-2 border-t border-[var(--gralith-dark-border)] pt-4 text-sm text-[var(--gralith-dark-text-secondary)] sm:grid-cols-3">
-        {["Menos captura manual", "Responsables claros", "Seguimiento medible"].map(
+        {["Identificar duplicidades", "Definir responsables", "Acordar seguimiento"].map(
           (item) => (
             <div key={item} className="flex items-center gap-2">
               <ShieldCheck className="size-4 shrink-0 text-[var(--gralith-garnet-muted)]" aria-hidden="true" />
@@ -152,8 +156,8 @@ export function AutomationProcessSection() {
         <SectionReveal>
           <SectionHeading
             eyebrow="Proceso"
-            title="Primero ordenar el flujo. Después automatizar con precisión."
-            description="Primero entendemos cómo trabaja el equipo. Después diseñamos una primera versión útil, adoptable y conectada al flujo real."
+            title="Primero ordenar el flujo. Después evaluar qué automatizar."
+            description="Primero entendemos cómo trabaja el equipo. Después definimos el alcance de una primera fase."
             variant="dark"
           />
         </SectionReveal>

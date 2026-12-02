@@ -22,9 +22,9 @@ const scatteredInputs = [
 
 const traceableOutputs = [
   { label: "Expedientes", detail: "casos y documentos centralizados", icon: FolderKanban },
-  { label: "Tareas", detail: "responsables y próximos pasos", icon: Workflow },
-  { label: "Auditoría", detail: "historial de cambios y decisiones", icon: ShieldCheck },
-  { label: "Búsqueda", detail: "contexto localizable en segundos", icon: Search },
+  { label: "Actividad", detail: "registro de movimientos del asunto", icon: Workflow },
+  { label: "Auditoría", detail: "historial de cambios registrados", icon: ShieldCheck },
+  { label: "Búsqueda", detail: "consulta de información registrada", icon: Search },
 ];
 
 export function DynamicOperationsWall() {
@@ -36,8 +36,8 @@ export function DynamicOperationsWall() {
         <SectionReveal>
           <SectionHeading
             eyebrow="De dispersión a operación trazable"
-            title="La información entra por muchos canales. La operación debe responder desde uno."
-            description="Gralith toma señales operativas dispersas y las convierte en vistas, responsables y trazabilidad para que el equipo trabaje con menos fricción."
+            title="La información del despacho está dispersa. Organizarla empieza por el expediente."
+            description="Gralith ayuda a organizar la información que el equipo registra en cada expediente, facilitando la consulta de documentos, actividad y contexto operativo."
             className="[&_h2]:text-primary-foreground [&_p:first-child]:text-primary-foreground/70 [&_p:last-child]:text-primary-foreground/74"
           />
         </SectionReveal>
@@ -55,7 +55,7 @@ export function DynamicOperationsWall() {
           <div className="relative z-10 grid min-w-0 gap-4 lg:grid-cols-[0.88fr_1fr_0.88fr] lg:items-center">
             <div className="min-w-0">
               <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/68">
-                Entrada
+                Información dispersa
               </p>
               <StaggerContainer className="grid gap-3" delay={80} step={65}>
                 {scatteredInputs.map(({ label, detail, icon: Icon }) => (
@@ -94,16 +94,16 @@ export function DynamicOperationsWall() {
                     Gralith
                   </h3>
                   <p className="mx-auto mt-2 max-w-xs text-sm leading-6 text-[var(--gralith-dark-text-secondary)]">
-                    Reglas, roles y actividad conectadas en una vista común.
+                    Expedientes, documentos y actividad en una vista común.
                   </p>
                 </div>
 
                 <div className="mt-5 grid gap-3">
                   {[
-                    ["Entrada registrada", "cada señal queda ligada a un expediente"],
-                    ["Responsable asignado", "el equipo sabe qué sigue y quién actúa"],
-                    ["Historial visible", "la operación conserva evidencia consultable"],
-                    ["Contexto localizado", "la información se encuentra sin saltos"],
+                    ["Registro por expediente", "el equipo incorpora la información relevante al expediente"],
+                    ["Seguimiento del asunto", "consulta el estado y la actividad registrada"],
+                    ["Historial visible", "consulta los cambios registrados"],
+                    ["Contexto localizado", "consulta la información del asunto"],
                   ].map(([label, detail], index) => (
                     <div
                       key={label}
@@ -153,6 +153,9 @@ export function DynamicOperationsWall() {
               </StaggerContainer>
             </div>
           </div>
+          <p className="mt-4 text-xs leading-5 text-primary-foreground/68">
+            Esquema ilustrativo: el equipo registra la información; no muestra conexiones automáticas con estos canales.
+          </p>
         </div>
       </div>
     </section>
